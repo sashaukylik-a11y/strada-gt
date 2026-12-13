@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b0e14" />
+    <title>STRADA GT — 3D Гонка</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas" aria-label="3D гоночная сцена STRADA GT"></canvas>
+
+      <!-- Always-available FPS Counter -->
+      <div id="fps-badge" class="fps-badge is-hidden" aria-live="off">
+        <span id="fps-value">60</span>
+        <span class="fps-unit">FPS</span>
+        <span id="fps-ms" class="fps-ms">16.6 мс</span>
+      </div>
+
+      <!-- Speed lines vignette during extreme velocity -->
+      <div id="speed-vignette" class="speed-vignette" aria-hidden="true"></div>
+
+      <!-- UI Root populated by ScreenController & HUD -->
+      <div id="ui-root" class="ui-root"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
